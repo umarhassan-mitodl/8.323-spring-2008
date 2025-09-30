@@ -1,0 +1,66 @@
+{
+  "term": "Spring",
+  "year": "2008",
+  "level": [
+    "Graduate"
+  ],
+  "topics": [
+    [
+      "Science",
+      "Physics",
+      "Condensed Matter Physics"
+    ],
+    [
+      "Science",
+      "Physics",
+      "Particle Physics"
+    ],
+    [
+      "Science",
+      "Physics",
+      "Quantum Mechanics"
+    ],
+    [
+      "Science",
+      "Physics",
+      "Relativity"
+    ],
+    [
+      "Science",
+      "Physics",
+      "Theoretical Physics"
+    ]
+  ],
+  "legacy_uid": "09156a72-47ed-bc2a-1dca-bf4602ac9d96",
+  "instructors": {
+    "content": [
+      "3d0b085b-3b49-dc03-1a30-85de9ff67612"
+    ],
+    "website": "ocw-www"
+  },
+  "course_image": {
+    "content": "f1c7dc91-30c5-6c36-1eb9-98215d8ba973",
+    "website": "8-323-relativistic-quantum-field-theory-i-spring-2008"
+  },
+  "course_title": "Relativistic Quantum Field Theory I",
+  "hide_download": true,
+  "course_description": "8.323, Relativistic Quantum Field Theory I, is a one-term self-contained subject in quantum field theory. Concepts and basic techniques are developed through applications in elementary particle physics, and condensed matter physics.\n",
+  "department_numbers": [
+    "8"
+  ],
+  "extra_course_numbers": "",
+  "primary_course_number": "8.323",
+  "course_image_thumbnail": {
+    "content": "b6f2eb15-7e3d-ea91-2ca3-7e46189cdda3",
+    "website": "8-323-relativistic-quantum-field-theory-i-spring-2008"
+  },
+  "hide_download_original": true,
+  "learning_resource_types": [
+    "Problem Sets",
+    "Lecture Notes"
+  ],
+  "site_uid": "76e0192a-0e78-440d-96cb-ca6c6e282c6e",
+  "site_short_id": "8.323-spring-2008",
+  "site_url_path": "courses/8-323-relativistic-quantum-field-theory-i-spring-2008",
+  "title": "Course Metadata"
+}
