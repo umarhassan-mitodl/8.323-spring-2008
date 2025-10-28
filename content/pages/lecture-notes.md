@@ -2,8 +2,6 @@
 content_type: page
 description: This section provides lecture notes intended to be read as independent
   documents along with lecture slides intended for classroom use.
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 ocw_type: CourseSection

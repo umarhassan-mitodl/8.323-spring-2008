@@ -43,7 +43,6 @@
     "website": "8-323-relativistic-quantum-field-theory-i-spring-2008"
   },
   "course_title": "Relativistic Quantum Field Theory I",
-  "hide_download": true,
   "course_description": "8.323, Relativistic Quantum Field Theory I, is a one-term self-contained subject in quantum field theory. Concepts and basic techniques are developed through applications in elementary particle physics, and condensed matter physics.\n",
   "department_numbers": [
     "8"
@@ -54,7 +53,6 @@
     "content": "b6f2eb15-7e3d-ea91-2ca3-7e46189cdda3",
     "website": "8-323-relativistic-quantum-field-theory-i-spring-2008"
   },
-  "hide_download_original": true,
   "learning_resource_types": [
     "Problem Sets",
     "Lecture Notes"

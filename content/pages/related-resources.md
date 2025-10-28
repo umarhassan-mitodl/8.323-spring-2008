@@ -2,8 +2,6 @@
 content_type: page
 description: This section provides links to recommended online resources and a list
   of recommended books for the course.
-hide_download: true
-hide_download_original: null
 learning_resource_types: []
 ocw_type: CourseSection
 title: Related Resources
@@ -13,19 +11,19 @@ uid: 4a0078dc-a023-0988-12bc-959efe98f4ef
 Recommended Online Resources
 ----------------------------
 
-[Corrections Page](http://www.slac.stanford.edu/~mpeskin/QFT.html) for the required textbook _Introduction to Quantum Field Theory_
+{{% resource_link "a4f2afe7-eaaf-4481-b514-14618e91989c" "Corrections Page" %}} for the required textbook _Introduction to Quantum Field Theory_
 
-[Weak Interactions](http://www.people.fas.harvard.edu/~hgeorgi/283.html) by Howard Georgi, Professor, Department of Physics, Harvard University
+{{% resource_link "ea629932-8ccf-4019-8bfc-6d397515d49c" "Weak Interactions" %}} by Howard Georgi, Professor, Department of Physics, Harvard University
 
-[Lectures on Quantum Field Theory](http://www.damtp.cam.ac.uk/user/dt281/qft.html) by Dr. David Tong, High Energy Particle Physics Group, Department of Applied Mathematics and Theoretical Physics, University of Cambridge
+{{% resource_link "53ca5006-940a-4c0d-9020-c49beb7b0ed7" "Lectures on Quantum Field Theory" %}} by Dr. David Tong, High Energy Particle Physics Group, Department of Applied Mathematics and Theoretical Physics, University of Cambridge
 
-The Department of Physics at Harvard Universtity has made available video recordings of lectures by the late [Sidney Coleman](http://en.wikipedia.org/wiki/Sidney_Coleman) for his graduate course Quantum Field Theory. The [videos](https://www.physics.harvard.edu/events/videos/Phys253) were recorded during the 1975-1976 academic year. In additon, handwritten lecture notes of the lectures are available as transcribed by Brian Hill. Each scanned file is about 6.5 MB in size.
+The Department of Physics at Harvard Universtity has made available video recordings of lectures by the late {{% resource_link "14a7baaf-2a3e-41b7-a7ef-1e4133d64e42" "Sidney Coleman" %}} for his graduate course Quantum Field Theory. The {{% resource_link "6ae74814-dc5c-4425-a4ad-908b74b2d82e" "videos" %}} were recorded during the 1975-1976 academic year. In additon, handwritten lecture notes of the lectures are available as transcribed by Brian Hill. Each scanned file is about 6.5 MB in size.
 
-*   Part 1 ([PDF - 6.5 MB](http://www.damtp.cam.ac.uk/user/dt281/qft/col1.pdf))
+*   Part 1 ({{% resource_link "869ee98a-6f28-4dd6-84b8-167ab5c300c5" "PDF - 6.5 MB" %}})
 
-*   Part 2 ([PDF - 6.4 MB](http://www.damtp.cam.ac.uk/user/dt281/qft/col2.pdf))
+*   Part 2 ({{% resource_link "3e8149c5-74f5-46c5-a4aa-30336187afb4" "PDF - 6.4 MB" %}})
 
-[Bryan Gin-ge Chen](https://arxiv.org/abs/1110.5013) has produced a TeX version of about 11 lectures of the 28 lectures in Brian Hill's notes.
+{{% resource_link "c28ba768-ae75-4b0c-b5b3-25bb12678103" "Bryan Gin-ge Chen" %}} has produced a TeX version of about 11 lectures of the 28 lectures in Brian Hill's notes.
 
 Recommended Books
 -----------------

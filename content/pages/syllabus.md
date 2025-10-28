@@ -3,8 +3,6 @@ content_type: page
 description: This syllabus section provides the course description and information
   on course meeting times, prerequisites, the required textbook, grading, grading,
   homework policy, and the list of lecture topics.
-hide_download: true
-hide_download_original: null
 learning_resource_types: []
 ocw_type: CourseSection
 title: Syllabus
